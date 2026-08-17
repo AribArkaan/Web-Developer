@@ -8,6 +8,7 @@ import Projects from './sections/Projects';
 // import Skills from './sections/Skills';
 import Certificates from './sections/Certificates';
 import UiuxPortfolio from './sections/UiuxPortfolio';
+import Project3D from './sections/3DProject';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
 
@@ -53,6 +54,7 @@ function App() {
         {/* <Skills /> */}
         <Certificates />
         <UiuxPortfolio />
+        <Project3D />
         <Contact />
       </main>
       <Footer />
