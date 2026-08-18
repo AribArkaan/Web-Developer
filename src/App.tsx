@@ -54,7 +54,7 @@ function App() {
         {/* <Skills /> */}
         <Certificates />
         <UiuxPortfolio />
-        <Project3D />
+        <Project3D key="3dproject" />
         <Contact />
       </main>
       <Footer />
