@@ -108,7 +108,7 @@ const Project3D = () => {
       title: ' ',
       category: 'Interior',
       image: '/aset/3D/interior dinding samping.jpeg',
-      detailVideo: '/aset/3D/BB regency (3).png/aset/3D/interior dinding samping.jpeg',
+      detailVideo: '/aset/3D/interior dinding samping.jpeg',
       description: '',
     },
       {
@@ -139,7 +139,7 @@ const Project3D = () => {
   };
 
   return (
-    <section id="uiux" className="relative py-24 md:py-32 bg-deadpool-black overflow-hidden">
+    <section id="3dproject" className="relative py-24 md:py-32 bg-deadpool-black overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0">
         <div className="absolute top-1/2 left-0 w-1/3 h-1/2 bg-gradient-to-r from-deadpool-red/5 to-transparent" />
