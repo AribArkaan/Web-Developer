@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { ChevronDown } from 'lucide-react';
 
 // NOTE: Tambahkan font Press Start 2P di index.html:
