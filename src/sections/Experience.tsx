@@ -45,6 +45,21 @@ const Experience = () => {
       ],
       skills: ['Java', 'OOP', 'Teaching Assistance'],
     },
+    {
+      company: 'Ardes.Studio',
+      position: '3D Designer, Admin,',
+      type: 'Freelance',
+      period: 'Mei 2026 - Now',
+      location: 'Bandung',
+      logo: '/aset/ardeslogo.png',
+      responsibilities: [
+        'Membuat model arsitektur dan interior 3D menggunakan SketchUp untuk berbagai jenis bangunan, termasuk rumah tinggal, rumah kos (kos-kosan), sekolah, serta bangunan komersial dan fasilitas publik lainnya.',
+        'Menyederhanakan alur kerja pemodelan 3D dan pengaturan rendering, sehingga memangkas waktu pengerjaan per tampilan (view) desain dari 3 hari menjadi di bawah 24 jam dengan tetap menjaga konsistensi kualitas visual.',
+        'Menangani konsultasi klien secara langsung untuk menggali kebutuhan desain serta menerjemahkan spesifikasi klien menjadi hasil visualisasi 3D yang akurat.',
+        'Mengelola dan memelihara profil Google Business (Google Profil Bisnis), termasuk memperbarui detail layanan dan memantau analitik (insights) profil untuk melacak visibilitas serta pertumbuhan bisnis.'
+      ],
+      skills: ['3D Modeling', 'Google Business','3D Modeling','SketchUp', 'AutoCad'],
+    },
   ];
 
   return (
